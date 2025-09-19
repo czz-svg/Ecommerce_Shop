@@ -1,0 +1,18 @@
+.page { max-width: 1000px; margin:2rem auto; padding:0 1rem; }
+.title { font-size:1.7rem; color:#00a693; margin-bottom:1rem; }
+.toolbar { display:flex; gap:.5rem; margin-bottom:.75rem; }
+.toolbar input,.toolbar select { padding:.5rem .7rem; border:1px solid #cfcfcf; border-radius:8px; }
+.btnPrimary { border:0; background:#00a693; color:#fff; border-radius:8px; padding:.5rem .9rem; font-weight:600; }
+.tableWrap { overflow:auto; border:1px solid #eee; border-radius:12px; background:#fff; }
+.table { width:100%; border-collapse:collapse; }
+.table th,.table td { padding:.6rem .5rem; border-bottom:1px solid #f0f0f0; text-align:left; vertical-align:top; }
+.nameCell { display:flex; gap:.6rem; }
+.nameCell img { width:52px; height:52px; object-fit:cover; border-radius:8px; background:#f6f6f6; }
+.name { font-weight:600; }
+.sub { color:#777; font-size:.9rem; }
+.actions { display:flex; gap:.4rem; }
+.actions button { border:1px solid #ddd; background:#fff; border-radius:8px; padding:.4rem .6rem; cursor:pointer; }
+.actions .danger { background:#ef5350; color:#fff; border-color:#ef5350; }
+.pagination { display:flex; gap:.5rem; justify-content:center; padding:.75rem 0; }
+.empty { text-align:center; color:#777; padding:1rem 0; }
+.toastFixed { position:fixed; right:16px; bottom:16px; z-index:1000; background:#00a693; color:#fff; padding:.55rem .9rem; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,.18); }

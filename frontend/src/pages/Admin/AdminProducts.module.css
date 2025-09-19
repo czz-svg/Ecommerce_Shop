@@ -1,0 +1,9 @@
+.page { max-width: 780px; margin: 2rem auto; padding: 0 1rem; }
+.title { font-size: 1.7rem; color:#00a693; margin-bottom: 1rem; }
+.card { background:#fff; border:1px solid #eee; border-radius:12px; padding:1rem; display:grid; gap:.75rem; }
+.label { display:grid; gap:.25rem; }
+.input, .textarea { padding:.6rem .75rem; border:1px solid #cfcfcf; border-radius:8px; font-size:1rem; }
+.row2 { display:grid; grid-template-columns: 1fr 1fr; gap:.75rem; }
+.btnPrimary { border:0; background:#00a693; color:#fff; border-radius:8px; padding:.6rem 1rem; font-weight:600; cursor:pointer; }
+.toastFixed { position:fixed; right:16px; bottom:16px; z-index:1000; background:#00a693; color:#fff; padding:.55rem .9rem; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,.18); }
+@media (max-width:700px){ .row2 { grid-template-columns: 1fr; } }

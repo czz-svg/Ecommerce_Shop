@@ -1,0 +1,7 @@
+
+html { scrollbar-gutter: stable both-edges; }
+
+
+@supports not (scrollbar-gutter: stable) {
+  body { overflow-y: scroll; } 
+}

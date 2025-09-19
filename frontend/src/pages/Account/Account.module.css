@@ -1,0 +1,40 @@
+.page { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+.title { font-size: 1.8rem; color:#00a693; margin-bottom: 1rem; }
+
+.card, .cardMuted {
+  background:#fff; border:1px solid #eee; border-radius: 12px;
+  padding: 1rem; margin-bottom: 1rem; box-shadow: 0 4px 10px rgba(0,0,0,.04);
+}
+.cardMuted { background: #fafafa; }
+
+.h2 { font-size: 1.1rem; margin-bottom: .5rem; color:#333; }
+.form { display: grid; gap: .75rem; }
+.label { display: grid; gap: .25rem; }
+.input {
+  padding: .6rem .75rem; border:1px solid #cfcfcf; border-radius: 8px; font-size: 1rem;
+}
+.row { display: flex; gap: .5rem; align-items: center; }
+
+.btnPrimary {
+  border:0; background:#00a693; color:#fff; border-radius: 8px;
+  padding: .6rem 1rem; font-weight: 600; cursor: pointer;
+}
+.btnGhost {
+  border:1px solid #ddd; background:#fff; color:#333; border-radius: 8px;
+  padding: .55rem 1rem; cursor: pointer;
+}
+.btnDanger {
+  border:0; background:#ef5350; color:#fff; border-radius: 8px;
+  padding: .6rem 1rem; font-weight: 600; cursor: pointer;
+}
+
+.toast {
+  display: inline-block; margin-top: .25rem;
+  background:#00a693; color:#fff; padding:.35rem .7rem; border-radius: 6px;
+}
+.links{display: flex; gap:2rem;}
+.link{
+  border:0; background:#00a693; color:#fff; border-radius: 8px;
+  padding: .6rem 1rem; font-weight: 600; cursor: pointer;
+  text-decoration: none;
+}

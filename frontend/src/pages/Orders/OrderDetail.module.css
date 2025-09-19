@@ -1,0 +1,17 @@
+.page{max-width:900px;margin:2rem auto;padding:0 1rem}
+.title{font-size:1.6rem;color:#00a693;margin-bottom:.75rem}
+.card{background:#fff;border:1px solid #eee;border-radius:12px;padding:1rem;margin-bottom:1rem}
+.h2{font-size:1.1rem;margin:0 0 .5rem}
+.row{display:flex;gap:1rem;flex-wrap:wrap}
+.addr{color:#333;display:grid;gap:.15rem}
+.items{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.item{display:flex;justify-content:space-between;gap:.5rem}
+.name{flex:1}
+.actions{display:flex;gap:.5rem}
+.btn{border:1px solid #ddd;background:#fff;border-radius:8px;padding:.45rem .8rem;cursor:pointer}
+.btnPrimary{border:0;background:#00a693;color:#fff;border-radius:8px;padding:.45rem .8rem;cursor:pointer}
+.btnDanger{border:0;background:#ef5350;color:#fff;border-radius:8px;padding:.45rem .8rem;cursor:pointer}
+.badge{color:#fff;border-radius:6px;padding:.15rem .45rem;text-transform:capitalize}
+.history{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;color:#333}
+.note{color:#555;margin-left:.25rem}
+.toastFixed{position:fixed;right:16px;bottom:16px;z-index:1000;background:#00a693;color:#fff;padding:.55rem .9rem;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.18)}

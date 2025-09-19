@@ -1,0 +1,14 @@
+.page{max-width:900px;margin:2rem auto;padding:0 1rem}
+.title{font-size:1.6rem;color:#00a693;margin-bottom:.75rem}
+.toastFixed{position:fixed;right:16px;bottom:16px;z-index:1000;background:#00a693;color:#fff;padding:.55rem .9rem;border-radius:10px}
+.list{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
+.card{background:#fff;border:1px solid #eee;border-radius:12px;padding:.8rem}
+.head{display:flex;gap:.5rem;align-items:center}
+.right{margin-left:auto;font-weight:700}
+.badge{color:#fff;border-radius:6px;padding:.15rem .45rem;text-transform:capitalize}
+.items{display:flex;gap:.6rem;flex-wrap:wrap;margin:.4rem 0 .6rem;color:#333}
+.actions{display:flex;gap:.5rem}
+.btn{border:1px solid #ddd;background:#fff;border-radius:8px;padding:.45rem .8rem;cursor:pointer}
+.btnPrimary{border:0;background:#00a693;color:#fff;border-radius:8px;padding:.45rem .8rem;cursor:pointer}
+.btnDanger{border:0;background:#ef5350;color:#fff;border-radius:8px;padding:.45rem .8rem;cursor:pointer}
+.pagination{display:flex;gap:.6rem;justify-content:center;margin-top:.8rem}

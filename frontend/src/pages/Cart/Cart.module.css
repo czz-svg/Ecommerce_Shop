@@ -1,0 +1,46 @@
+/* toast nổi */
+.toastFixed {
+  position: fixed; right: 16px; bottom: 16px; z-index: 1000;
+  background:#00a693; color:#fff; padding:.55rem .9rem; border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.18); pointer-events:none;
+  animation: toastInOut 1.3s ease;
+}
+@keyframes toastInOut {
+  0% { opacity:0; transform: translateY(6px); }
+  15% { opacity:1; transform: translateY(0); }
+  85% { opacity:1; transform: translateY(0); }
+  100% { opacity:0; transform: translateY(6px); }
+}
+
+/* hộp số lượng */
+.qtyBox { display:flex; align-items:center; gap:.4rem; }
+.qtyBtn {
+  width:34px; height:34px; border:1px solid #ddd; background:#fff; border-radius:8px; cursor:pointer;
+  font-size:18px; line-height:1; display:flex; align-items:center; justify-content:center;
+}
+.qtyBtn:disabled { opacity:.5; cursor:not-allowed; }
+.qtyInput {
+  width:64px; text-align:center; padding:.4rem .3rem; border:1px solid #ddd; border-radius:8px;
+}
+
+/* giữ style cũ của bạn, ví dụ: */
+.page { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+.title { font-size: 1.6rem; color:#00a693; margin-bottom: 1rem; }
+.list { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:.75rem; }
+.item { display:flex; align-items:center; gap:.75rem; background:#fff; border:1px solid #eee; border-radius:12px; padding:.6rem; }
+.item img { width:84px; height:84px; object-fit:cover; border-radius:8px; }
+.info { flex:1; }
+.name { font-weight:600; }
+.sub { color:#555; }
+.stockNote { color:#888; font-size:.9rem; margin-top:.2rem; }
+.remove { border:0; background:#ef5350; color:#fff; padding:.5rem .8rem; border-radius:8px; cursor:pointer; }
+.remove:hover{ opacity:.9; }
+.footer { margin-top: 1rem; display:flex; justify-content:space-between; align-items:center; }
+.total { font-size:1.2rem; font-weight:700; }
+.checkout { border:1px; border-radius:8px; padding:.6rem 1rem; background:#00a693; color:#fff; font-weight:600; cursor:pointer;
+text-decoration: none; }
+.checkout:hover{
+  background: white;
+  color: #292929;
+  border: 1px solid #00a693;
+}
